@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { FullMapModal } from './components/FullMapModal';
-import { GameHUD } from './components/GameHUD';
-import { GameModal } from './components/GameModal';
-import { LifeSimModal } from './components/LifeSimModal';
-import { PhoneModal } from './components/PhoneModal';
-import { StoryDialogueModal } from './components/StoryDialogueModal';
-import { WaypointPos } from './components/mapRenderer';
+import { FullMapModal } from './FullMapModal';
+import { GameHUD } from './GameHUD';
+import { GameModal } from './GameModal';
+import { LifeSimModal } from './LifeSimModal';
+import { PhoneModal } from './PhoneModal';
+import { StoryDialogueModal } from './StoryDialogueModal';
+import { WaypointPos } from './MapRenderer';
+
 import { SanAndreasEngine } from './game/engine';
 import {
   HudCustomConfig,
