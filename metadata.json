@@ -1,0 +1,6 @@
+{
+  "name": "San Andreas Mini 3D",
+  "description": "Open-world 3D action sandbox with vehicles, missions, shops, crew recruitment, police chases, and the Pacific Bank vault heist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

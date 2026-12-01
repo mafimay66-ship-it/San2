@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100dvh;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #141820;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  overscroll-behavior: none;
+}
+
+.touch-pan-y,
+.touch-pan-x {
+  -webkit-overflow-scrolling: touch;
+}
+
+.font-display {
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes starBlink {
+  from {
+    color: #ffd54f;
+    transform: scale(1);
+  }
+  to {
+    color: #ff5252;
+    transform: scale(1.16);
+  }
+}
+
+.star-flash {
+  animation: starBlink 0.45s infinite alternate;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.ctx-pop {
+  animation: popIn 0.16s ease-out;
+}
+
+@keyframes hitMarkerBurst {
+  0% {
+    transform: scale(0.55) rotate(-6deg);
+    opacity: 1;
+  }
+  38% {
+    transform: scale(1.25) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+.hit-marker-anim {
+  animation: hitMarkerBurst 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hit-marker-anim,
+  .star-flash,
+  .ctx-pop {
+    animation: none;
+    opacity: 0.92;
+  }
+}
+
+.reduced-motion .hit-marker-anim,
+.reduced-motion .star-flash,
+.reduced-motion .ctx-pop {
+  animation: none !important;
+  transition: none !important;
+}
+
+.high-contrast-hud .hud-surface {
+  background-color: #05070b !important;
+  border-color: #f8fafc !important;
+  color: #ffffff !important;
+}
+
+.high-contrast-hud .hud-muted {
+  color: #e2e8f0 !important;
+}
+
